@@ -24,3 +24,7 @@
     />
   </a>
 </p>
+
+## Copyright and reuse
+
+© Jinhyuk Kim. You can link to this profile and view or fork it under GitHub’s terms. I reserve all other rights to my original profile content, subject to applicable law. Linked projects have their own licenses; third-party badges and logos belong to their respective owners.
