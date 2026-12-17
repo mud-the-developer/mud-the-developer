@@ -24,22 +24,3 @@
     />
   </a>
 </p>
-
-<!-- <table>
-  <tr>
-    <td width="32%" valign="top">
-      <img src="./metrics-overview.svg" width="100%" alt="GitHub Overview" />
-    </td>
-    <td width="32%" valign="top">
-      <img src="./metrics-languages.svg" width="100%" alt="Languages" />
-    </td>
-    <td width="32%" valign="top">
-      <img src="./metrics-wakatime.svg" width="100%" alt="WakaTime" />
-    </td>
-  </tr>
-</table> -->
-<!-- <p align="left">
-  <img src="./metrics-overview.svg" width="95%" alt="GitHub Overview" />
-  <img src="./metrics-languages.svg" width="50%" alt="Languages" />
-  <img src="./metrics-wakatime.svg" width="95%" alt="WakaTime" />
-</p> -->
